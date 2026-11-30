@@ -5,6 +5,7 @@ from homeassistant.components.frontend import add_extra_js_url
 from homeassistant.components.http import StaticPathConfig
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
+from homeassistant.loader import async_get_integration
 from homeassistant.helpers.event import async_track_time_interval
 
 from .history_manager import SYNC_TICK, HistoryManager
@@ -43,7 +44,7 @@ async def _async_register_card(hass: HomeAssistant) -> None:
         [StaticPathConfig(CARD_URL_BASE, str(card_path.parent), False)]
     )
 
-    version = card_path.stat().st_mtime_ns
+    version = (await async_get_integration(hass, DOMAIN)).version
     url = f"{CARD_URL_BASE}/{CARD_FILE}?v={version}"
 
     if await _async_register_resource(hass, url):
