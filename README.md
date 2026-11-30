@@ -81,7 +81,7 @@ Zie hieronder een voorbeeld van een match:
 <img width="20%" height="20%" alt="HA-AA-Navigatie-knop" src="https://github.com/user-attachments/assets/e1fc0dae-9ab9-4491-be40-2f5f7244ae53" />
 
 ## Uitslagen
-Direct zicht op de uitslagen in de pool, filter gemakkelijk wie je wel en niet wilt zien. Eigen team krijgt gouden rand bij winst.
+Direct zicht op de uitslagen in de pool, filter gemakkelijk welk team je wel en niet wilt zien. Eigen team krijgt gouden rand bij winst.
 
 <img width="40%" height="40%" alt="uitslagen" src="https://github.com/user-attachments/assets/11e937d2-0b37-470a-8ce5-2a518dcec1fe" />
 
@@ -92,7 +92,7 @@ Laat notities achter bij iedere wedstrijd, notities gaan mee van de dagkaart naa
 
 
 ## Heatmaps
-Registreer waar de tegenstander gedurende de match het beeste hit.
+Registreer waar de tegenstander gedurende de match het meeste hit.
 
 <img width="40%" height="40%" alt="heatmap" src="https://github.com/user-attachments/assets/e39652a2-bd78-4820-b9b3-bc99c1d2215e" />
 
