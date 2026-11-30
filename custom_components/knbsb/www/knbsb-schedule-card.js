@@ -2486,7 +2486,7 @@
 
                 return `
                     <tr class="${own ? "own" : ""}">
-                        <td class="pos" title="Positie">${row.position ?? ""}</td>
+                        <td class="pos" title="Positie">${this.escapeHtml(row.position ?? "")}</td>
                         <td class="tm">
                             ${url
                                 ? `<img src="${this.escapeAttribute(url)}" alt="" loading="lazy">`
@@ -2504,7 +2504,7 @@
                                                 : t === "down" ? "bad" : "");
                                     return `<td class="${cls}" title="${this.escapeAttribute(
                                         `${tip} – ${name}`
-                                    )}">${row[key] ?? ""}</td>`;
+                                    )}">${this.escapeHtml(row[key] ?? "")}</td>`;
                                 }
                             )
                             .join("")}
@@ -2681,7 +2681,7 @@
                     )}
                     <div class="res-score">
                         ${hasScore
-                            ? `${match.home_score} - ${match.away_score}`
+                            ? this.escapeHtml(`${match.home_score} - ${match.away_score}`)
                             : "vs"}
                     </div>
                     ${side(
